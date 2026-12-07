@@ -1,0 +1,66 @@
+/* MovieSeen mobile reading layout · 2026-12 */
+/* Load after style.css and optional literary.css */
+@media (max-width: 767px) {
+  html { -webkit-text-size-adjust: 100%; }
+  body { overflow-x: hidden; }
+  .site-shell { width: 100%; min-width: 0; }
+  .site-header { padding: 24px 20px 21px; gap: 16px; align-items: center; }
+  .mark { width: 72px; height: 72px; font-size: 34px; flex: 0 0 72px; }
+  .identity { min-width: 0; }
+  .site-title { display:block; font-size: clamp(26px, 7vw, 34px); line-height: 1.2; overflow-wrap: anywhere; }
+  .tagline { font-size: 14px; line-height: 1.55; margin: 8px 0 4px; }
+  .counts { font-size: 13px; }
+  .main-nav { overflow-x: auto; overscroll-behavior-inline: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-inline: 10px; }
+  .main-nav::-webkit-scrollbar { display: none; }
+  .main-nav a { font-size: 14px; padding: 14px 13px; min-height: 48px; display:flex; align-items:center; }
+  .content { padding: 26px 18px 64px; min-height: 65vh; }
+  .notice { padding: 14px 16px; font-size: 14px; }
+  .section-head { margin: 10px 0 18px; gap: 10px; }
+  .section-head h2 { font-size: 24px; }
+  .section-head span { font-size: 13px; }
+  .cards { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .post-card { min-height: 0; aspect-ratio: 4 / 3; padding: 22px 20px 19px; border-radius: 2px; justify-content: flex-start; }
+  .card-label { left: 20px; top: 17px; font-size: 13px; }
+  .post-card h3 { font-size: clamp(22px, 5.8vw, 29px); line-height: 1.35; margin-top: auto; margin-bottom: 18px; word-break: keep-all; }
+  .card-bottom { flex-direction: row; justify-content:space-between; align-items:flex-end; gap: 12px; }
+  .card-author { font-size: 12px; }
+  .card-film { font-size: 11px; line-height: 1.45; text-align: right; }
+  .search-panel { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin: 8px 0 24px; }
+  .search-panel label { grid-column: 1 / -1; }
+  .search-panel input { width: 100%; min-width: 0; font-size: 16px; }
+  .search-panel button { white-space: nowrap; }
+  .article { max-width: 100%; min-width: 0; }
+  .back-link { margin-bottom: 30px; font-size: 14px; }
+  .article-kicker, .eyebrow { font-size: 12px; }
+  .article h1 { font-size: clamp(30px, 8vw, 42px); line-height: 1.32; letter-spacing: -.035em; margin: 16px 0; }
+  .article-subtitle { font-size: 17px; line-height: 1.65; }
+  .article-meta { font-size: 12px; gap: 8px 14px; padding: 15px 0 22px; }
+  .article-body { padding-top: 23px; font-size: 16.5px; line-height: 1.95; overflow-wrap: break-word; word-break: keep-all; }
+  .article-body h2 { font-size: 24px; line-height: 1.4; margin: 2em 0 .8em; }
+  .article-body h3 { font-size: 20px; line-height: 1.45; margin: 1.85em 0 .75em; }
+  .article-body p { margin: 0 0 1.35em; }
+  .article-body img, .article-cover img { display: block; max-width: 100%; width: auto; height: auto; margin-inline: auto; }
+  .article-body figure { max-width: 100%; margin: 25px 0; }
+  .article-body figcaption { font-size: 12px; line-height: 1.6; padding: 0 10px; }
+  .article-body pre { overflow-x:auto; max-width:100%; }
+  .article-body iframe, .article-body video { max-width: 100%; }
+  .article-end { margin-top: 50px; }
+  .archive-header { padding-bottom: 23px; }
+  .archive-header h1 { font-size: 32px; }
+  .archive-group { padding: 22px 0; }
+  .archive-group h2 { font-size: 22px; }
+  .archive-group li { display:block; padding: 10px 0; }
+  .archive-group li span { display:block; text-align:left; margin-top: 4px; }
+  .site-footer { padding: 28px 18px 36px; font-size: 12px; line-height: 1.7; }
+}
+@media (max-width: 390px) {
+  .site-header { padding-inline: 14px; gap: 12px; }
+  .mark { width: 62px; height: 62px; flex-basis: 62px; font-size: 30px; }
+  .site-title { font-size: 27px; }
+  .tagline { font-size: 13px; }
+  .content { padding-inline: 14px; }
+  .post-card { aspect-ratio: 1 / 1; padding-inline: 16px; }
+  .card-label { left:16px; }
+  .post-card h3 { font-size: 21px; }
+  .article-body { font-size: 16px; }
+}
